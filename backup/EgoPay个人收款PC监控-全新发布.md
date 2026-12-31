@@ -36,7 +36,7 @@
 > 任意系统软件对接-30元/月
 ## 兼容V免签系统、兼容[EgoPay系统](https://github.com/shinian-a/EgoPay)，*支持自定义对接*，支持易支付v1协议及所有易支付接口，同时支持对接[异次元店铺系统](https://faka.wiki/zh-cn/)、[独角Dujiao-Next](https://dujiao-next.com/)等发卡系统；如果你是开发者那么很容易使用，提供了代码示例，只需要接收监控的form请求并处理
 
-## 推荐下载：[点击一键下载](https://share.feijipan.com/s/Evf58gOT)
+## 推荐下载：[点击一键下载](https://share.feijipan.com/s/s6iWzdB7)
 
 ## 监控端主界面
 `Gmeek-html<img src="https://img.remit.ee/i/PnQk3QPFo83t">`
@@ -84,6 +84,6 @@
 
 ---
 
-v4.0.0：2026-11-28 00:18 使用更便捷，安全稳定。保存网站不迷路
+v4.0.1.0：2026-12-31 使用更便捷，安全稳定。保存网站不迷路
 
 `Gmeek-html<iframe srcdoc="<script src='https://player.xfyun.club/js/music-player/music-player.min.js'></script><xf-music-player is-monitoring='true' theme='xf-original-theme' is-auto-popup='true' colorful-lyric='true' audio-visualizer='true' mode='cloud' api-url='https://music.api.xfyun.club/api/v1/music/top?platform=netease&topId=3778678' autoplay='true' volume='0.3'></xf-music-player>" style="border:none;width:100%;height:200px;" title="音乐播放器" sandbox="allow-scripts allow-same-origin" loading="lazy"></iframe>`
